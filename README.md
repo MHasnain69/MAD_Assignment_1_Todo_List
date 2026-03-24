@@ -1,6 +1,13 @@
 # assignment1
 
-A new Flutter project.
+A Flutter Todo App.
+
+Group Members: 
+Muhammad Hasnain
+Sejal
+Sneha Rai
+Mohibba Fatima Khan
+
 
 ## Getting Started
 
